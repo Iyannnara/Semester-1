@@ -1,0 +1,9 @@
+8
+B001;Beras 5kg;65000;18
+B002;Minyak Goreng 1L;18000;35
+B003;Gula Pasir 1kg;16000;4
+B004;Telur Ayam 1kg;28000;12
+B005;Kopi Bubuk 200g;14000;3
+B006;Teh Celup Kotak;7500;25
+B007;Sabun Mandi Cair;22000;8
+B008;Mie Instan Bungkus;3500;50

@@ -1,0 +1,28 @@
+=== LAPORAN MINGGUAN ===
+Barang             | H1 H2 H3 H4 H5 H6 H7 | Total
+Beras 5kg          |  4  1  0  3  1  4  2 |    15
+Minyak Goreng 1L   |  5  3  2  6  4  8  5 |    33
+Gula Pasir 1kg     |  1  0  2  1  0  3  1 |     8
+Telur Ayam 1kg     |  2  2  1  2  3  1  2 |    13
+Kopi Bubuk 200g    |  1  1  0  2  1  2  0 |     7
+Teh Celup Kotak    |  0  2  1  1  2  3  1 |    10
+Sabun Mandi Cair   |  1  0  1  2  1  1  2 |     8
+Mie Instan Bungkus |  8  6  5 10  7 12  9 |    57
+Total/Hari         | 22 15 12 27 19 34 22 |
+Hari 1: Rp486000
+Hari 2: Rp225000
+Hari 3: Rp143000
+Hari 4: Rp489500
+Hari 5: Rp296500
+Hari 6: Rp594500
+Hari 7: Rp375000
+Total Pendapatan 1 Minggu: Rp2609500
+
+Top 3 Barang Terlaris:
+1. Mie Instan Bungkus (57 unit)
+2. Minyak Goreng 1L (33 unit)
+3. Beras 5kg (15 unit)
+
+Stok Menipis (< 5):
+- Gula Pasir 1kg (sisa 4)
+- Kopi Bubuk 200g (sisa 3)
